@@ -1,4 +1,5 @@
-/* CarVault 14A */
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap");
 
 /* Website Colors */
 :root {
@@ -9,6 +10,9 @@
   --page-background: #f4f4f4;
   --text-color: #222222;
   --card-background: #ffffff;
+
+  --font-heading: "Outfit", sans-serif;
+  --font-body: "Roboto", sans-serif;
 }
 
 /* General Page Styling */
@@ -28,8 +32,17 @@ main {
 
 h1,
 h2,
-h3 {
-  font-family: Arial, sans-serif;
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+body,
+p,
+li {
+  font-family: var(--font-body);
 }
 
 h1 {
@@ -89,7 +102,6 @@ li {
   border-radius: 10px;
 }
 
-/* General Page Spacing */
 .section-space {
   padding-top: 45px;
   padding-bottom: 45px;
@@ -108,7 +120,7 @@ li {
   color: var(--accent-color);
 }
 
-/* Step Page Content Cards */
+/* Step Page Cards */
 .content-card {
   background-color: var(--card-background);
   color: var(--text-color);
@@ -126,7 +138,7 @@ li {
   margin-bottom: 10px;
 }
 
-/* Helpful Tip */
+/* Tip */
 .tip-card {
   background-color: #eeeeee;
   border-left: 5px solid var(--accent-color);
@@ -343,4 +355,57 @@ footer a:hover {
   .car-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* Navbar Background */
+.navbar {
+  background-color: var(--primary-color) !important;
+}
+
+/* Navbar Links */
+.navbar .nav-link {
+  color: var(--secondary-color) !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: var(--accent-color) !important;
+}
+
+/* Navbar Brand */
+.navbar .navbar-brand {
+  color: var(--accent-color) !important;
+}
+
+/* Primary Buttons */
+.btn-primary {
+  background-color: var(--accent-color) !important;
+  border-color: var(--accent-color) !important;
+  color: var(--secondary-color) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+/* Danger Buttons */
+.btn-danger {
+  background-color: var(--accent-color) !important;
+  border-color: var(--accent-color) !important;
+  color: var(--secondary-color) !important;
+}
+
+.btn-danger:hover {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+/* Link Hover */
+a {
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-color);
 }
